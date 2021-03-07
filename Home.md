@@ -1,1 +1,1 @@
-![image] (https://github.com/lucynguyenn/lucynguyenn.github.io/issues/1#issue-823909740 "Hanoi_Vietnam" {width=250px height=300px})
+# color: red;
